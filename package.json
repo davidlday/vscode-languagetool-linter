@@ -521,12 +521,12 @@
     "@typescript-eslint/eslint-plugin": "^8.59.1",
     "@typescript-eslint/parser": "^8.59.1",
     "@vscode/test-electron": "^2.5.2",
-    "@vscode/vsce": "^3.7.1",
+    "@vscode/vsce": "^3.9.2",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-jsdoc": "^62.9.0",
     "json": "^11.0.0",
-    "mocha": "^11.7.5",
+    "mocha": "^12.0.3",
     "ts-loader": "^9.5.7",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
@@ -539,7 +539,7 @@
     "annotatedtext-rehype": "^0.6.0",
     "annotatedtext-remark": "^0.8.0",
     "execa": "^9.6.1",
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "node-fetch": "^2.7.0",
     "portfinder": "^1.0.38"
   }
